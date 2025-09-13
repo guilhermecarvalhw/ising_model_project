@@ -1,0 +1,17 @@
+DATA_DIR = "./data/"
+OUTPUT_DIR = "./outputs/"
+
+LATTICE_DIM = 40  # dimension grille 40x40
+CRITICAL_TEMP = 2.269
+
+TEST_SPLIT_RATIO = 0.2
+RANDOM_STATE = 42
+
+# Forêt Aléatoire
+RF_MAX_DEPTH = 5
+RF_N_ESTIMATORS = 100
+
+# CNN
+CNN_EPOCHS = 30
+CNN_BATCH_SIZE = 128
+CNN_PATIENCE = 5 # early stopping
